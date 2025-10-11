@@ -4,7 +4,6 @@ import requests
 import io
 from sodapy import Socrata
 from io import StringIO
-
 from dotenv import load_dotenv
 import os
 
@@ -13,8 +12,6 @@ username = os.getenv("NYCUSERNAME")
 password = os.getenv("NYCPASSWORD")
 MyAppToken = os.getenv("APPTOKEN")
 
-print(username)
-print(password)
 
 data_client = Socrata("data.cityofnewyork.us",
                       MyAppToken,
@@ -24,9 +21,6 @@ data_client = Socrata("data.cityofnewyork.us",
 
 results = data_client.get("4b4i-vvec", limit=5000)
 results_df = pd.DataFrame.from_records(results)
-results_df['trip_distance'] = pd.to_numeric(results_df['trip_distance'], errors='coerce')
-print(results_df[results_df['trip_distance'] < 30])
-# print(results_df.head)
 
 
 # The destination bucket and filename on the MinIO server
