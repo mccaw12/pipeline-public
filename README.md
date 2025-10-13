@@ -71,8 +71,8 @@ The project follows a modular data pipeline, broken down into clear stages:
 ---
 
 ### Key Results
-- [Highlight one or two major findings or model performance metrics]  
-- [Optional: include a sample chart or table]  
+- Despite being a model chosen without too much thought, the program maintains a 5+- minute error when it predicts journey 
+time which is more than ideal given the lack of information
 - Demonstrates proficiency in **data engineering**, **analysis**, and **ML modeling**  
 
 ---
