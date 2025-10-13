@@ -1,15 +1,13 @@
 from minio import Minio
 import pandas as pd
-import requests
 import io
 from sodapy import Socrata
-from io import StringIO
 from dotenv import load_dotenv
 import os
 
 load_dotenv()
-username = os.getenv("NYCUSERNAME")
-password = os.getenv("NYCPASSWORD")
+username = os.getenv("NYCOPENDATAUSERNAME")
+password = os.getenv("NYCOPENDATAPASSWORD")
 MyAppToken = os.getenv("APPTOKEN")
 
 

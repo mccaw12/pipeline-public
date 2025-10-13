@@ -36,7 +36,7 @@ df = df[df['ratecodeid'].isin([0, 1, 2, 3, 4, 5, 6])]
 df = df[df['passenger_count'].between(1, 6)]
 df = df[df['payment_type'].isin([0, 1, 2, 3, 4, 5, 6])]
 df = df[df['total_amount'] > 0]
-
+print(df.columns)
 print("making engine")
 engine = create_engine('sqlite:///taxisdb.db')
 df.to_sql('taxi_data', con=engine, if_exists='replace', index=False)
