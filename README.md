@@ -7,12 +7,6 @@ information gained from this process to create new features and inform a basic p
 RandomForestRegressor. Predicting trip duration within 5+- mins accuracy given the general area and the time of day
 It highlights skills in **data cleaning, feature engineering, data analysis, and machine learning**
 
----
-
-### Project Structure
-
----
-
 ### Features
 - Modular **data pipeline** — ingestion (MinIO) → cleaning & DB creation → modeling & prediction
 - **Data Analysis** import created db file into datagrep to import it into datagrip for analysus
