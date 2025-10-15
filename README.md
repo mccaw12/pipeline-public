@@ -70,15 +70,23 @@ The project follows a modular data pipeline, broken down into clear stages:
 
 ---
 
-### Key Results
-- [Highlight one or two major findings or model performance metrics]  
-- [Optional: include a sample chart or table]  
-- Demonstrates proficiency in **data engineering**, **analysis**, and **ML modeling**  
+### Summary & Results
+- The machine had to predict the taxi trip duration given:
+Hour of day
+Day of the week
+Area code
+General pickup location
+General drop-off location
+
+
+- Mean Absolute Error: 5.26 minutes
+- R² Score: 0.381
+- A reasonable result that Demonstrates proficiency in **data engineering**, **analysis**, and **ML modeling**  
 
 ---
 
 ### Next Steps
-- **Enhance visualization:** Incorporate `matplotlib` (and possibly `seaborn`) to communicate trends and model insights more effectively.  
+- **Enhance visualization:** Incorporate `matplotlib` to communicate trends and model insights in addition to the predictive model.  
 - **Expand modeling scope:** Develop an **optimization-focused model** (e.g., cost minimization, resource allocation) to demonstrate broader analytical capabilities beyond regression-based prediction.
 
 ---
